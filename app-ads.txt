@@ -1,0 +1,3 @@
+# app-ads.txt for Kivium (Highway Raja)
+# The AdMob line is added once the AdMob publisher ID is known:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
