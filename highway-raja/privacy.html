@@ -30,7 +30,7 @@ th{font-size:14px;color:var(--mute);font-weight:600}
 .blank{display:inline-block;min-width:14ch;padding:1px 8px;border-bottom:2px solid var(--or);background:light-dark(#fff4e4,#2a2112);font-weight:600}
 a{color:light-dark(#b25e00,#ffb74d)}
 footer{border-top:1px solid var(--line);padding:20px;color:var(--mute);font-size:15px}
-@media(max-width:600px){h1{font-size:36px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(max-width:600px){h1{font-size:36px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:block;border:0;padding:3px 0;text-align:start}.stack td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -95,6 +95,7 @@ footer{border-top:1px solid var(--line);padding:20px;color:var(--mute);font-size
  <h2>Deleting your data</h2>
  <ul>
   <li><b>Game progress:</b> uninstall the app, or use Android Settings → Apps → Highway Raja → Storage → Clear data.</li>
+  <li><b>Step-by-step guide:</b> <a href="delete-data.html">Delete your Highway Raja data</a>.</li>
   <li><b>Ad data:</b> reset or delete your advertising ID as above; Google's retention is described in its privacy policy.</li>
  </ul>
 
